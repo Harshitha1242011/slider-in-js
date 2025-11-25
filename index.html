@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>slider</title>
+    </head>
+    <body>
+        <section>
+            <img class="myslides" src="animal-7790230_1280.jpg" style="width:500px">
+            <img class="myslides" src="irish-setter-8203156_1280.jpg" style="width:500px">
+            <img class="myslides" src="rabbit-9926492_1280.jpg" style="width:500px">
+            
+        </section>
+        <script>
+            var myindex=0;
+            carousel();
+            function carousel(){
+                var i;
+                var x=document.getElementsByClassName("myslides");
+                for(i=0;i<x.length;i++){
+                    x[i].style.display="none";
+
+                }
+                myindex++;
+                if(myindex >x.length){myindex=1};
+                x[myindex-1].style.display="block";
+                setTimeout(carousel,3000);
+
+            }
+        </script>
+    </body>
+</html>
